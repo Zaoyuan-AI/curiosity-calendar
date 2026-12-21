@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-27",
+  "weekday": "星期五",
+  "subtitle": "首发样刊",
+  "series": "",
+  "day_num": null,
+  "quotes": [],
+  "items": [
+    {
+      "index": 1,
+      "cluster": "nature",
+      "badge": "科学侦探",
+      "category": "主故事 · 科学侦探",
+      "title": "不敲碎一块石头，怎么发现金字塔里的\"隐藏密室\"？",
+      "is_featured": true,
+      "paragraphs": [
+        "**开场钩子**\n爸爸小时候特别迷埃及金字塔——两百多万块巨石堆成四十多层楼高，里面到底还藏着多少没被发现的暗道？可金字塔是世界瑰宝，谁也不能拿电钻乱打洞。那科学家怎么给一座石头山\"拍 X 光\"呢？",
+        "**宇宙派来的免费 X 光**\n从 2017 年起，国际科研团队 [ScanPyramids](https://en.wikipedia.org/wiki/ScanPyramids) 想到了一个极酷的办法：利用宇宙射线撞击地球大气层产生的\"缪子\"（Muon）。缪子像细雨一样穿透金字塔，石头越厚拦住的越多；如果里面有空心密室，穿透过去的缪子就会明显变多。",
+        "接连破案的新线索\n靠着粒子探测器，科学家先在 2017 年于胡夫金字塔内部发现了[一处飞机大小的巨大未知空腔](https://inria.hal.science/hal-01630260/file/ScanPyramids.pdf)，2023 年又用内窥镜首次拍到了[北面入口后方隐藏四千五百年的走廊](https://www.archaeology.wiki/blog/2023/03/03/unknown-room-discovered-in-the-great-pyramid/)。就在 2026 年 4 月，慕尼黑工业大学等团队又用雷达和超声波，在孟卡拉金字塔东侧发现了[两处疑似\"第二秘密入口\"的隐藏空腔。](https://www.sciencedaily.com/releases/2026/04/260423031525.htm)",
+        "[至今未解的悬念\n这些空腔究竟是用来分散巨石重量的减压结构，还是古埃及人故意封存的秘密通道？全世界科学家至今仍在探索中](https://www.sciencedaily.com/releases/2026/04/260423031525.htm)。"
+      ],
+      "classical": null,
+      "question": "如果派你当金字塔探测队队长，不准破坏一块石头，除了宇宙射线和超声波，你还能想到什么办法去看看密室里藏着什么？"
+    },
+    {
+      "index": 2,
+      "cluster": "society",
+      "badge": "生活经济",
+      "category": "今日商业活水 · 2 分钟",
+      "title": "为什么商场电影院总藏在顶楼，化妆品都在一楼？",
+      "is_featured": false,
+      "paragraphs": [
+        "一楼门口客流最大、租金最贵，高利润的化妆品和珠宝付得起租金还能撑门面；而电影院和网红餐厅自带\"吸铁石效应\"，大家是专程为它们来的，放在顶楼也会坐扶梯上去，顺路就把二三四五楼的店铺全都带活了。"
+      ],
+      "classical": null,
+      "question": ""
+    }
+  ]
+}

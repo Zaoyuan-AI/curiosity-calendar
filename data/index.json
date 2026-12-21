@@ -1,0 +1,328 @@
+{
+  "updated_at": "2026-12-21",
+  "total_days": 25,
+  "clusters": [
+    {
+      "id": "world",
+      "name": "看世界",
+      "subtitle": "今日雷达"
+    },
+    {
+      "id": "nature",
+      "name": "探自然",
+      "subtitle": "科学侦探"
+    },
+    {
+      "id": "humanities",
+      "name": "读人文",
+      "subtitle": "跨越古今"
+    },
+    {
+      "id": "society",
+      "name": "懂社会",
+      "subtitle": "真实赛场"
+    }
+  ],
+  "days": [
+    {
+      "date": "2026-12-21",
+      "weekday": "星期一",
+      "subtitle": "每日好奇心菜单（冬至）",
+      "series": "探索与勇气系列",
+      "day_num": 22,
+      "item_count": 11,
+      "featured_title": "今天是冬至，白天全年最短，为什么反而不是一年里最冷的日子？",
+      "featured_badge": "物理宇宙",
+      "has_featured": false,
+      "quote_preview": "「知是行之始，行是知之成。」"
+    },
+    {
+      "date": "2026-12-20",
+      "weekday": "星期日",
+      "subtitle": "每日好奇心菜单",
+      "series": "探索与勇气系列",
+      "day_num": 21,
+      "item_count": 11,
+      "featured_title": "南极望远镜画出最清晰“隐形宇宙地图”，用大爆炸余辉揪出暗物质！",
+      "featured_badge": "物理宇宙",
+      "has_featured": false,
+      "quote_preview": "「问渠那得清如许？为有源头活水来。」"
+    },
+    {
+      "date": "2026-12-19",
+      "weekday": "星期六",
+      "subtitle": "每日好奇心菜单",
+      "series": "探索与勇气系列",
+      "day_num": 20,
+      "item_count": 11,
+      "featured_title": "为什么冰块能浮在水面上，反倒救了冬天湖底的鱼虾？",
+      "featured_badge": "物理宇宙",
+      "has_featured": false,
+      "quote_preview": "「不经一番寒彻骨，怎得梅花扑鼻香。」"
+    },
+    {
+      "date": "2026-12-18",
+      "weekday": "星期五",
+      "subtitle": "每日好奇心菜单",
+      "series": "探索与勇气系列",
+      "day_num": 19,
+      "item_count": 11,
+      "featured_title": "为什么陀螺高速转起来能单脚站稳，火箭上天竟然也靠它指路？",
+      "featured_badge": "物理宇宙",
+      "has_featured": false,
+      "quote_preview": "「会当凌绝顶，一览众山小。」"
+    },
+    {
+      "date": "2026-12-17",
+      "weekday": "星期四",
+      "subtitle": "每日好奇心菜单",
+      "series": "探索与勇气系列",
+      "day_num": 18,
+      "item_count": 11,
+      "featured_title": "几十吨重的铁家伙怎么飞上天？全靠机翼把空气“又推又吸”！",
+      "featured_badge": "物理宇宙",
+      "has_featured": false,
+      "quote_preview": "「非学无以广才，非志无以成学。」"
+    },
+    {
+      "date": "2026-12-16",
+      "weekday": "星期三",
+      "subtitle": "每日好奇心菜单",
+      "series": "探索与勇气系列",
+      "day_num": 17,
+      "item_count": 11,
+      "featured_title": "为什么夜空里的星星总在眨眼睛，而木星、金星却亮得稳稳当当？",
+      "featured_badge": "物理宇宙",
+      "has_featured": false,
+      "quote_preview": "「读万卷书，行万里路。」"
+    },
+    {
+      "date": "2026-12-15",
+      "weekday": "星期二",
+      "subtitle": "每日好奇心菜单",
+      "series": "探索与勇气系列",
+      "day_num": 16,
+      "item_count": 11,
+      "featured_title": "空间站里的宇航员飘在空中，其实不是因为那里“没有地球引力”！",
+      "featured_badge": "物理宇宙",
+      "has_featured": false,
+      "quote_preview": "「天下事有难易乎？为之，则难者亦易矣；不为，则易者亦难矣。」"
+    },
+    {
+      "date": "2026-12-14",
+      "weekday": "星期一",
+      "subtitle": "每日好奇心菜单",
+      "series": "探索与勇气系列",
+      "day_num": 15,
+      "item_count": 11,
+      "featured_title": "早期宇宙最“亲密”双黑洞现身！相距仅 570 光年，未来或将合体",
+      "featured_badge": "物理宇宙",
+      "has_featured": false,
+      "quote_preview": "「千磨万击还坚劲，任尔东西南北风。」"
+    },
+    {
+      "date": "2026-12-13",
+      "weekday": "星期日",
+      "subtitle": "每日好奇心菜单",
+      "series": "探索与勇气系列",
+      "day_num": 14,
+      "item_count": 11,
+      "featured_title": "今晚星空大秀！双子座流星雨迎来极大值，每小时最高 150 颗",
+      "featured_badge": "物理宇宙",
+      "has_featured": false,
+      "quote_preview": "「长风破浪会有时，直挂云帆济沧海。」"
+    },
+    {
+      "date": "2026-12-12",
+      "weekday": "星期六",
+      "subtitle": "每日好奇心菜单",
+      "series": "探索与勇气系列",
+      "day_num": 13,
+      "item_count": 11,
+      "featured_title": "告别“排队打电话”！我国建起 440 公里量子通信“多维立交桥”",
+      "featured_badge": "物理宇宙",
+      "has_featured": false,
+      "quote_preview": "「行百里者半九十。」"
+    },
+    {
+      "date": "2026-12-11",
+      "weekday": "星期五",
+      "subtitle": "每日好奇心菜单",
+      "series": "探索与勇气系列",
+      "day_num": 12,
+      "item_count": 11,
+      "featured_title": "天文学家抓到首颗“会隐身的行星”，竟是邻居引力在搞鬼",
+      "featured_badge": "物理宇宙",
+      "has_featured": false,
+      "quote_preview": "「世之奇伟、瑰怪、非常之观，常在于险远。」"
+    },
+    {
+      "date": "2026-12-10",
+      "weekday": "星期四",
+      "subtitle": "每日好奇心菜单",
+      "series": "探索与勇气系列",
+      "day_num": 11,
+      "item_count": 11,
+      "featured_title": "太阳里的“隐藏声波”，像两级火箭把太阳风推向太空",
+      "featured_badge": "物理宇宙",
+      "has_featured": false,
+      "quote_preview": "「千淘万漉虽辛苦，吹尽狂沙始到金。」"
+    },
+    {
+      "date": "2026-12-09",
+      "weekday": "星期三",
+      "subtitle": "每日好奇心菜单",
+      "series": "探索与勇气系列",
+      "day_num": 10,
+      "item_count": 11,
+      "featured_title": "科学家重新给太阳“体检”，竟发现太阳里的白银比过去以为的多出 55%！",
+      "featured_badge": "物理宇宙",
+      "has_featured": false,
+      "quote_preview": "第一言（东方智慧）：“学而不思则罔，思而不学则殆。”"
+    },
+    {
+      "date": "2026-12-08",
+      "weekday": "星期二",
+      "subtitle": "每日好奇心菜单",
+      "series": "探索与勇气系列",
+      "day_num": 9,
+      "item_count": 11,
+      "featured_title": "天王星和海王星长得像双胞胎，最新化学侦查却说它们的“身世”天差地别！",
+      "featured_badge": "物理宇宙",
+      "has_featured": false,
+      "quote_preview": "第一言（东方智慧）：“不积跬步，无以至千里；不积小流，无以成江海。”"
+    },
+    {
+      "date": "2026-12-07",
+      "weekday": "星期一",
+      "subtitle": "每日好奇心菜单",
+      "series": "探索与勇气系列",
+      "day_num": 8,
+      "item_count": 11,
+      "featured_title": "把原子粘在一起的力，和把宇宙推着越胀越大的力，竟可能是“同一套密码”？",
+      "featured_badge": "物理宇宙",
+      "has_featured": false,
+      "quote_preview": "第一言（东方智慧）：“知者不惑，仁者不忧，勇者不惧。”"
+    },
+    {
+      "date": "2026-12-06",
+      "weekday": "星期日",
+      "subtitle": "每日好奇心菜单",
+      "series": "探索与勇气系列",
+      "day_num": 7,
+      "item_count": 11,
+      "featured_title": "中国“天问二号”刚刚在飞速旋转的迷你小行星上完成“太空抓土”！",
+      "featured_badge": "物理宇宙",
+      "has_featured": false,
+      "quote_preview": "第一言（东方智慧）：“路漫漫其修远兮，吾将上下而求索。”"
+    },
+    {
+      "date": "2026-12-05",
+      "weekday": "星期六",
+      "subtitle": "每日好奇心菜单",
+      "series": "探索与勇气系列",
+      "day_num": 6,
+      "item_count": 11,
+      "featured_title": "牛津科学家发现打破太阳能“天生魔咒”的神奇材料，吸光超强还能少丢 75% 电量！",
+      "featured_badge": "物理宇宙",
+      "has_featured": false,
+      "quote_preview": "第一言（东方智慧）：“纸上得来终觉浅，绝知此事要躬行。”"
+    },
+    {
+      "date": "2026-12-04",
+      "weekday": "星期五",
+      "subtitle": "每日好奇心菜单",
+      "series": "探索与勇气系列",
+      "day_num": 5,
+      "item_count": 11,
+      "featured_title": "飞往木星冰海洋的探测器，为什么这周要先“调头飞回地球”蹭一次引力弹弓？",
+      "featured_badge": "物理宇宙",
+      "has_featured": false,
+      "quote_preview": "第一言（东方智慧）：“穷则变，变则通，通则久。”"
+    },
+    {
+      "date": "2026-12-03",
+      "weekday": "星期四",
+      "subtitle": "每日好奇心菜单",
+      "series": "探索与勇气系列",
+      "day_num": 4,
+      "item_count": 11,
+      "featured_title": "53 年前的今天，人类探测器第一次擦过木星，怎么借了它一把“引力弹弓”飞出太阳系？",
+      "featured_badge": "物理宇宙",
+      "has_featured": false,
+      "quote_preview": "第一言（东方智慧）：“日日行，不怕千万里；常常做，不怕千万事。”"
+    },
+    {
+      "date": "2026-12-02",
+      "weekday": "星期三",
+      "subtitle": "每日好奇心菜单",
+      "series": "探索与勇气系列",
+      "day_num": 3,
+      "item_count": 11,
+      "featured_title": "两个超级黑洞迎头相撞，背后竟藏着一条意外简单的“自然法则”？",
+      "featured_badge": "物理宇宙",
+      "has_featured": false,
+      "quote_preview": "第一言（东方智慧）：“博观而约取，厚积而薄发。”"
+    },
+    {
+      "date": "2026-12-01",
+      "weekday": "星期二",
+      "subtitle": "每日好奇心菜单",
+      "series": "探索与勇气系列",
+      "day_num": 2,
+      "item_count": 11,
+      "featured_title": "不用 Wi-Fi 和无线电，物理学家竟靠“万有引力”穿墙发了一条暗号！",
+      "featured_badge": "物理宇宙",
+      "has_featured": false,
+      "quote_preview": "第一言（东方智慧）：“不塞不流，不止不行。”"
+    },
+    {
+      "date": "2026-11-30",
+      "weekday": "星期一",
+      "subtitle": "每日好奇心菜单",
+      "series": "探索与勇气系列",
+      "day_num": 1,
+      "item_count": 11,
+      "featured_title": "时速 350 公里的复兴号高铁上，硬币为什么能稳稳立住几分钟不倒？",
+      "featured_badge": "物理宇宙",
+      "has_featured": false,
+      "quote_preview": "第一言（东方智慧）：“凡事预则立，不预则废。”"
+    },
+    {
+      "date": "2026-11-29",
+      "weekday": "星期日",
+      "subtitle": "每日好奇心菜单",
+      "series": "",
+      "day_num": null,
+      "item_count": 11,
+      "featured_title": "救护车迎面开过来和开远时，警笛声为什么会“变调”？",
+      "featured_badge": "物理宇宙",
+      "has_featured": false,
+      "quote_preview": ""
+    },
+    {
+      "date": "2026-11-28",
+      "weekday": "星期六",
+      "subtitle": "每日好奇心菜单（11 选）",
+      "series": "",
+      "day_num": null,
+      "item_count": 11,
+      "featured_title": "找暗物质的望远镜，顺手在自家后院抓到一颗新彗星",
+      "featured_badge": "物理宇宙",
+      "has_featured": false,
+      "quote_preview": ""
+    },
+    {
+      "date": "2026-11-27",
+      "weekday": "星期五",
+      "subtitle": "首发样刊",
+      "series": "",
+      "day_num": null,
+      "item_count": 2,
+      "featured_title": "不敲碎一块石头，怎么发现金字塔里的\"隐藏密室\"？",
+      "featured_badge": "科学侦探",
+      "has_featured": true,
+      "quote_preview": ""
+    }
+  ]
+}

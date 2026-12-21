@@ -1,0 +1,22 @@
+{
+  "name": "好奇心日历 · 给儿子的每日10分钟",
+  "short_name": "好奇心日历",
+  "description": "面向 10 岁男孩的全学科每日通识与故事手机阅读站",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FAF7F0",
+  "theme_color": "#FAF7F0",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "./apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
