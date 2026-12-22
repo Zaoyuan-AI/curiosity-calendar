@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22",
-  "total_days": 26,
+  "updated_at": "2026-12-23",
+  "total_days": 27,
   "clusters": [
     {
       "id": "world",
@@ -24,6 +24,18 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-23",
+      "weekday": "星期三",
+      "subtitle": "每日好奇心菜单",
+      "series": "探索与勇气系列",
+      "day_num": 24,
+      "item_count": 12,
+      "featured_title": "1986 年的今天：不落地、不加油飞越 4.2 万公里！“飞行的油箱”旅行者号怎么创造航空奇迹？",
+      "featured_badge": "历史剧场",
+      "has_featured": true,
+      "quote_preview": "「志不求易者成，事不避难者进。」"
+    },
     {
       "date": "2026-12-22",
       "weekday": "星期二",
