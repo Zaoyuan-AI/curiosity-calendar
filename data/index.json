@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23",
-  "total_days": 27,
+  "updated_at": "2026-12-24",
+  "total_days": 28,
   "clusters": [
     {
       "id": "world",
@@ -24,6 +24,18 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-24",
+      "weekday": "星期四",
+      "subtitle": "每日好奇心菜单",
+      "series": "探索与勇气系列",
+      "day_num": 25,
+      "item_count": 12,
+      "featured_title": "冻不死、煮不烂、真空扔太空还能活？微观“地表最强生物”水熊虫的隐形玻璃铠甲！",
+      "featured_badge": "化学生命",
+      "has_featured": true,
+      "quote_preview": "「操千曲而后晓声，观千剑而后识器。」"
+    },
     {
       "date": "2026-12-23",
       "weekday": "星期三",
