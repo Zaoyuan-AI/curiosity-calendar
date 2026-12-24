@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24",
-  "total_days": 28,
+  "updated_at": "2026-12-25",
+  "total_days": 29,
   "clusters": [
     {
       "id": "world",
@@ -24,6 +24,18 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-25",
+      "weekday": "星期五",
+      "subtitle": "每日好奇心菜单",
+      "series": "探索与勇气系列",
+      "day_num": 26,
+      "item_count": 12,
+      "featured_title": "今日发射整整 5 周年！韦伯望远镜在 150 万公里外，为什么偏要打一把“网球场大的遮阳伞”？",
+      "featured_badge": "物理宇宙",
+      "has_featured": true,
+      "quote_preview": "「古之立大事者，不惟有超世之才，亦必有坚忍不拔之志。」"
+    },
     {
       "date": "2026-12-24",
       "weekday": "星期四",
