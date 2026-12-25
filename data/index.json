@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25",
-  "total_days": 29,
+  "updated_at": "2026-12-26",
+  "total_days": 30,
   "clusters": [
     {
       "id": "world",
@@ -24,6 +24,18 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-26",
+      "weekday": "星期六",
+      "subtitle": "每日好奇心菜单",
+      "series": "探索与勇气系列",
+      "day_num": 27,
+      "item_count": 12,
+      "featured_title": "司马迁写的“百川水银江河”，竟被现代物探队一扫验出真身？",
+      "featured_badge": "科学侦探",
+      "has_featured": true,
+      "quote_preview": "「世之奇伟、瑰怪、非常之观，常在于险远，而人之所罕至焉，故非有志者不能至也。」"
+    },
     {
       "date": "2026-12-25",
       "weekday": "星期五",
