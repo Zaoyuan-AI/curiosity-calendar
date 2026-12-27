@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27",
-  "total_days": 31,
+  "updated_at": "2026-12-28",
+  "total_days": 32,
   "clusters": [
     {
       "id": "world",
@@ -24,6 +24,18 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-28",
+      "weekday": "星期一",
+      "subtitle": "每日好奇心菜单",
+      "series": "探索与勇气系列",
+      "day_num": 29,
+      "item_count": 12,
+      "featured_title": "上海刚集齐现代四大桥型！黄浦江第 14 座大桥通车，为什么过去 50 年偏偏不造“悬索桥”？",
+      "featured_badge": "国内新局",
+      "has_featured": true,
+      "quote_preview": "「不闻不若闻之，闻之不若见之，知之不若行之；学至于行之而止矣。」"
+    },
     {
       "date": "2026-12-27",
       "weekday": "星期日",
