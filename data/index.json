@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28",
-  "total_days": 32,
+  "updated_at": "2026-12-29",
+  "total_days": 33,
   "clusters": [
     {
       "id": "world",
@@ -24,6 +24,18 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-29",
+      "weekday": "星期二",
+      "subtitle": "每日好奇心菜单",
+      "series": "探索与勇气系列",
+      "day_num": 30,
+      "item_count": 12,
+      "featured_title": "F1 赛车换 4 个轮胎仅需 1.80 秒！20 个人围攻一辆赛车，毫秒级的“赛道外科手术”是怎么炼成的？",
+      "featured_badge": "体育竞技",
+      "has_featured": true,
+      "quote_preview": "「胜人者有力，自胜者强。」"
+    },
     {
       "date": "2026-12-28",
       "weekday": "星期一",
