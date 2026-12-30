@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30",
-  "total_days": 34,
+  "updated_at": "2026-12-31",
+  "total_days": 35,
   "clusters": [
     {
       "id": "world",
@@ -24,6 +24,18 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-31",
+      "weekday": "星期四",
+      "subtitle": "每日好奇心菜单",
+      "series": "探索与勇气系列",
+      "day_num": 32,
+      "item_count": 12,
+      "featured_title": "1999 年的今天：午夜倒计时全球电脑差点“集体失忆”？代号“千年虫”的惊天保卫战！",
+      "featured_badge": "历史剧场",
+      "has_featured": true,
+      "quote_preview": "「长风破浪会有时，直挂云帆济沧海。」"
+    },
     {
       "date": "2026-12-30",
       "weekday": "星期三",
