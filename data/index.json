@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31",
-  "total_days": 35,
+  "updated_at": "2027-01-01",
+  "total_days": 36,
   "clusters": [
     {
       "id": "world",
@@ -24,6 +24,18 @@
     }
   ],
   "days": [
+    {
+      "date": "2027-01-01",
+      "weekday": "星期五",
+      "subtitle": "每日好奇心菜单",
+      "series": "专注与习惯系列",
+      "day_num": 1,
+      "item_count": 12,
+      "featured_title": "1801 年的今天：茫茫星海里揪出“逃跑的谷神星”！没有计算机的古人，怎么算出一颗隐形天体的轨道？",
+      "featured_badge": "物理宇宙",
+      "has_featured": true,
+      "quote_preview": "「人一能之己百之，人十能之己千之。果能此道矣，虽愚必明，虽柔必强。」"
+    },
     {
       "date": "2026-12-31",
       "weekday": "星期四",
